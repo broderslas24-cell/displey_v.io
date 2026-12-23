@@ -1,0 +1,24 @@
+{
+  "hosting": {
+    "site": "veneces-pley-publico-2026",
+    "public": "hosting-site",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".env",
+      "env",
+      "data.json",
+      "server.log",
+      "firebase-debug.log",
+      "uploads/**",
+      "uploabs/**",
+      "server.js",
+      "public/**",
+      "package.json",
+      "package-lock.json",
+      "README.md",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
